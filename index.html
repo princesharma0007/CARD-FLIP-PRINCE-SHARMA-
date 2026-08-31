@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <div class="  flex justify-center items-center text-4xl "> <h1 > CARD FLIP GAME</h1></div>
+
+    <div id="main-div" class=" bg-[#111827] mx-140 my-40 w-[35%]  h-160 border 2 border-black ">
+        <div class=" flex-rows  place-items-center">
+          <button id="moves-btn" class=" bg-white hover:bg-sky-400 border 1 my-6 mx-13 px-8  ">
+          <span> MOVES</span>
+           </button>
+          <button id="time-btn" class="  bg-white hover:bg-sky-400 border 1 my-8 mx-5 px-10 outline-none ">
+          <span>TIME</span>
+          </button>
+          
+          <button id="stats" class=" bg-white hover:bg-sky-400 border 1 mx-7 my-8 px-8 outline-none ">
+          <span> PLAYER STATS </span>
+          </button>
+           </div>
+       
+
+      <div id="cards" class="  my-10  m-30 flex item-center justify-content grid flex-rows grid-cols-4 gap-2 ">
+        <div state ="lock" id="one"   class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center ">  </div>
+        <div state ="lock" id="two"   class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="three" class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="four"  class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="five"  class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center"> </div>
+        <div state ="lock" id="six"   class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="seven" class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="eight" class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="nine"  class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="ten"   class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="eleven"class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="twelve"class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">  </div>
+        <div state ="lock" id="thirteen"class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">   </div>
+        <div state ="lock" id="fourteen"class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center">   </div>
+        <div state ="lock" id="fifteen"class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center ">   </div>
+        <div state ="lock" id="sixteen"class="bg-blue-400 h-20 w-20 transition-transform duration-500 ease-in-out rounded-lg hover:bg-sky-300 text-center ">   </div>
+     </div>
+         <div class="flex justify-center items-center"> 
+          <button id="start-btn" class=" bg-white border hover:bg-sky-400 1 m-5 px-6 outline-none ">
+          <span> START</span>
+          </button>
+          <button id="reset-btn" class=" bg-white hover:bg-sky-400 border 1 m-5 px-6 outline-none ">
+          <span> RESET</span>
+          </button>
+         </div>
+      
+    </div>
+     
+</div>
+  
+
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <script src="script.js"></script>
+</body>
+</html>
